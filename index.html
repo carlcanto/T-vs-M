@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Invaders</title>
+    <style>
+        body {
+            background-color: #333;
+            /* Dark grey */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: monospace;
+            color: #fff;
+            /* White text for the title */
+        }
+
+        h1 {
+            color: #fff;
+            /* White title */
+            font-family: monospace;
+            margin-bottom: 20px;
+            /* Space between title and canvas */
+        }
+
+        canvas {
+            background-color: #000;
+            /* Black canvas */
+            border: 2px solid #fff;
+            /* Optional: A white border to make it stand out */
+            display: block;
+            /* Remove extra space below canvas */
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Space Invaders</h1>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <!-- Link to your JavaScript file -->
+    <script src="script.js"></script>
+</body>
+
+</html>
